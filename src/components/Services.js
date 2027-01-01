@@ -29,7 +29,7 @@ const services = [
     title: "Invisible Grill Nets for Balcony",
     category: "INVISIBLE GRILLS",
     icon: faHouse,
-    image: "/images/hero3.jpg",
+    image: "/images/hero3.webp",
     description:
       "Enhance balcony safety with elegant invisible grill systems that help protect your family while maintaining open views and natural light.",
     features: [
@@ -42,7 +42,7 @@ const services = [
     title: "Invisible Grills for Cats",
     category: "PET SAFETY",
     icon: faPaw,
-    image: "/images/cats.jpg",
+    image: "/images/cats.webp",
     description:
       "Create a safer environment for your beloved cats with invisible grill solutions designed for balconies and suitable openings.",
     features: [
@@ -55,7 +55,7 @@ const services = [
     title: "Invisible Grills for Staircases",
     category: "HOME PROTECTION",
     icon: faBuilding,
-    image: "/images/staircase.jpg",
+    image: "/images/staircase.webp",
     description:
       "Improve staircase safety with carefully fitted invisible grill systems that complement your home's interior design.",
     features: [
@@ -68,7 +68,7 @@ const services = [
     title: "Invisible Grills for Windows",
     category: "WINDOW SAFETY",
     icon: faShieldHalved,
-    image: "/images/windows.jpg",
+    image: "/images/windows.webp",
     description:
       "Add an extra layer of protection to your windows with sleek invisible grill installations while preserving outside views.",
     features: [
@@ -81,7 +81,7 @@ const services = [
     title: "Stainless Steel Invisible Grills",
     category: "PREMIUM SOLUTIONS",
     icon: faGrip,
-    image: "/images/stainless-grill.jpg",
+    image: "/images/stainless-grill.webp",
     description:
       "Choose modern stainless-steel invisible grill systems designed to combine durability, practical protection and a clean finish.",
     features: [
@@ -94,7 +94,7 @@ const services = [
     title: "Balcony Safety Nets",
     category: "SAFETY NETS",
     icon: faHouse,
-    image: "/images/hero3.jpg",
+    image: "/images/hero3.webp",
     description:
       "Protect balcony spaces with professionally fitted safety nets designed for homes and apartments.",
     features: [
@@ -107,7 +107,7 @@ const services = [
     title: "Pigeon Safety Nets",
     category: "BIRD PROTECTION",
     icon: faDove,
-    image: "/images/hero2.jpg",
+    image: "/images/hero2.webp",
     description:
       "Help prevent pigeons from entering balconies, windows and other selected spaces with suitable bird protection netting.",
     features: [
@@ -120,7 +120,7 @@ const services = [
     title: "Children Safety Nets",
     category: "FAMILY SAFETY",
     icon: faChild,
-    image: "/images/hero1.jpg",
+    image: "/images/hero1.webp",
     description:
       "Add protective netting to selected open spaces to help create a safer environment for children at home.",
     features: [
@@ -133,7 +133,7 @@ const services = [
     title: "Duct Area Safety Nets",
     category: "BUILDING SAFETY",
     icon: faLayerGroup,
-    image: "/images/duct.jpg",
+    image: "/images/duct.webp",
     description:
       "Improve safety around building duct openings with appropriately measured and professionally installed safety nets.",
     features: [
@@ -146,7 +146,7 @@ const services = [
     title: "Bird Spikes",
     category: "BIRD CONTROL",
     icon: faDove,
-    image: "/images/bird.jpg",
+    image: "/images/bird.webp",
     description:
       "Discourage birds from settling on ledges, parapets and other selected surfaces with suitable bird spike installations.",
     features: [
@@ -230,7 +230,7 @@ const Services = () => {
           overflow: hidden;
           background:
             linear-gradient(100deg, rgba(7,17,35,.96), rgba(12,27,49,.84)),
-            url("/images/hero2.jpg")
+            url("/images/hero2.webp")
             center/cover no-repeat;
         }
 
@@ -549,7 +549,7 @@ const Services = () => {
               rgba(7,17,35,.97),
               rgba(16,36,65,.93)
             ),
-            url("/images/hero2.jpg")
+            url("/images/hero2.webp")
             center/cover no-repeat;
           text-align: center;
           color: white;

@@ -176,7 +176,7 @@ I would like to enquire about your services. Please contact me.`;
           overflow: hidden;
           background:
             linear-gradient(100deg, rgba(7,17,35,.96), rgba(12,27,49,.86)),
-            url("/images/hero2.jpg")
+            url("/images/hero2.webp")
             center/cover no-repeat;
         }
 
@@ -546,7 +546,7 @@ I would like to enquire about your services. Please contact me.`;
           padding: 90px 0;
           background:
             linear-gradient(100deg, rgba(7,17,35,.97), rgba(16,36,65,.93)),
-            url("/images/hero2.jpg")
+            url("/images/hero2.webp")
             center/cover no-repeat;
           color: #fff;
           text-align: center;

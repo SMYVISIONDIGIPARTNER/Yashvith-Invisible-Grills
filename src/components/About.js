@@ -158,7 +158,7 @@ const About = () => {
           overflow: hidden;
           background:
             linear-gradient(90deg, rgba(7,17,35,.96), rgba(12,27,49,.86)),
-            url("/images/hero2.jpg")
+            url("/images/hero2.webp")
             center/cover no-repeat;
         }
 
@@ -536,7 +536,7 @@ const About = () => {
           padding: 85px 0;
           background:
             linear-gradient(100deg, rgba(7,17,35,.97), rgba(16,36,65,.93)),
-            url("/images/hero2.jpg")
+            url("/images/hero2.webp")
             center/cover;
           color: white;
           text-align: center;
@@ -784,7 +784,7 @@ const About = () => {
           <div className="yv-about-image-wrap yv-about-reveal">
             <img
               className="yv-about-main-image"
-              src="/images/hero3.jpg"
+              src="/images/hero3.webp"
               alt="Modern home interior with elegant safety solutions"
               onError={(e) => {
                 e.currentTarget.onerror = null;
